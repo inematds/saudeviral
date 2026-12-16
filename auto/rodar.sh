@@ -217,7 +217,7 @@ $(cat "$EL/checar.log")" || true
     fi
     if grep -qx ok "$EL/checar.log"; then
       if [ "${SEM_AVATAR:-}" = 1 ]; then echo "longo: roteiro ok (teste sem avatar, não renderiza)"
-      else bash "$RAIZ/auto/longo.sh" "$EL" "$MODO · LONGO · $DATA_BR" > "$EL/longo.log" 2>&1 \
+      else env ${VALIDAR:+SEM_YT=1} bash "$RAIZ/auto/longo.sh" "$EL" "$MODO · LONGO · $DATA_BR" > "$EL/longo.log" 2>&1 \
         || { [ "$?" = 75 ] && aviso_longo "longo não saiu: máquina ocupada ($(grep -h OCUPADO "$EL/longo.log" | tail -1))" || aviso_longo "longo falhou: $(grep -h ERRO "$EL/longo.log" | tail -1)"; }; fi
     else aviso_longo "roteiro longo reprovado na conferência: $(grep PROBLEMA "$EL/checar.log" | head -3)"; fi
   fi
