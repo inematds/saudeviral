@@ -1,0 +1,105 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "zQTSkZ8Rtx0",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "De 9 a menos de 4 idas ao banheiro: a semana explicada",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "Sdf02cd6SoA",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "7 erros no banho: esfregar demais pode machucar a pele",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "JTMsRe4C5a4",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada | 325 mil mortes e o que os exames dizem",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "E6QLfDj_cZQ",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada: o que o sangue revela sobre o coração",
+   "data": "2026-12-15",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "A0_s2HkG_VE",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "7 erros no banho e outros alertas | A semana explicada",
+   "data": "2026-12-03",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "cNANnue_71k",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Ar de São Paulo: o alerta de Drauzio e os hábitos da semana",
+   "data": "2026-11-22",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "Xw71SqvOQb0",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Ar acima de 6× a referência: a semana da saúde explicada",
+   "data": "2026-11-22",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "S88Jr5Xnd3M",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Ar de SP: mais de 6 vezes o recomendado, segundo Drauzio",
+   "data": "2026-11-21",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "HJl-NudjWgo",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Ar de SP acima de 6×: a semana da saúde explicada",
+   "data": "2026-11-21",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "j_iqHeOoVcg",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "30 dias sem açúcar: o que Fernando Lemos diz que não pode prometer",
+   "data": "2026-11-20",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
