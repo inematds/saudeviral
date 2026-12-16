@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "RZ4MN5s0E54",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "2 kg de músculo a mais e o mesmo peso? Drauzio explica",
+   "data": "2026-12-16",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "zQTSkZ8Rtx0",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Ar de SP acima de 6×: a semana da saúde explicada",
    "data": "2026-11-21",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "j_iqHeOoVcg",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "30 dias sem açúcar: o que Fernando Lemos diz que não pode prometer",
-   "data": "2026-11-20",
    "canal": "",
    "fonte": "auto"
   }
