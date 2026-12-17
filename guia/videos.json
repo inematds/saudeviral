@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "l7g4fNGfhOs",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Drauzio cita mais de 325 mil mortes por doenças cardiovasculares",
+   "data": "2026-12-17",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "NTBpOA0m4ms",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Ar acima de 6× a referência: a semana da saúde explicada",
    "data": "2026-11-22",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "S88Jr5Xnd3M",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Ar de SP: mais de 6 vezes o recomendado, segundo Drauzio",
-   "data": "2026-11-21",
    "canal": "",
    "fonte": "auto"
   }
