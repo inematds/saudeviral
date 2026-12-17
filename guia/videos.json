@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "NTBpOA0m4ms",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "A semana explicada: apneia sem ronco, rins e intestino preso",
+   "data": "2026-12-17",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "RZ4MN5s0E54",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "Ar de SP: mais de 6 vezes o recomendado, segundo Drauzio",
-   "data": "2026-11-21",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "HJl-NudjWgo",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "Ar de SP acima de 6×: a semana da saúde explicada",
    "data": "2026-11-21",
    "canal": "",
    "fonte": "auto"
