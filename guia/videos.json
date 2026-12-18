@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "X0T3XSNkft0",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Drauzio cita 570 mil mortes por aids no mundo. O que mudou?",
+   "data": "2026-12-18",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "l7g4fNGfhOs",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "Ar de São Paulo: o alerta de Drauzio e os hábitos da semana",
-   "data": "2026-11-22",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Xw71SqvOQb0",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "Ar acima de 6× a referência: a semana da saúde explicada",
    "data": "2026-11-22",
    "canal": "",
    "fonte": "auto"
