@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "UxLSFdXhoOo",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Drauzio cita mais de 325 mil mortes cardiovasculares no Brasil",
+   "data": "2026-12-21",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "QzcLBYF8Cgw",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "7 erros no banho: esfregar demais pode machucar a pele",
-   "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "JTMsRe4C5a4",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "A semana explicada | 325 mil mortes e o que os exames dizem",
    "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
