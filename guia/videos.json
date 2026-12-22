@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "UtzGW2yExfU",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Câncer de próstata: por que ele pode passar despercebido?",
+   "data": "2026-12-22",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "UxLSFdXhoOo",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "16:9",
    "idioma": "pt",
    "titulo": "De 9 a menos de 4 idas ao banheiro: a semana explicada",
-   "data": "2026-12-15",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Sdf02cd6SoA",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "7 erros no banho: esfregar demais pode machucar a pele",
    "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
