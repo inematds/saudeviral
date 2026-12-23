@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "fZzS4EP70Z8",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Salmonela por mais de 7 dias na esponja? O que diz o estudo",
+   "data": "2026-12-23",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "UtzGW2yExfU",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "2 kg de músculo a mais e o mesmo peso? Drauzio explica",
    "data": "2026-12-16",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "zQTSkZ8Rtx0",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "De 9 a menos de 4 idas ao banheiro: a semana explicada",
-   "data": "2026-12-15",
    "canal": "",
    "fonte": "auto"
   }
