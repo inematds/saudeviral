@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "vhy5Eh1v2JA",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "saudeviral: vídeo de saúde demais? Veja quem disse o quê, com a fonte na tela",
+   "data": "2026-12-24",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "fZzS4EP70Z8",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "A semana explicada: apneia sem ronco, rins e intestino preso",
    "data": "2026-12-17",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "RZ4MN5s0E54",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "2 kg de músculo a mais e o mesmo peso? Drauzio explica",
-   "data": "2026-12-16",
    "canal": "",
    "fonte": "auto"
   }
