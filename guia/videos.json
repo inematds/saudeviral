@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "ZI2KTkoIkSI",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Apneia na síndrome de Down pode passar despercebida",
+   "data": "2026-12-25",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "vhy5Eh1v2JA",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Drauzio cita 570 mil mortes por aids no mundo. O que mudou?",
    "data": "2026-12-18",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "l7g4fNGfhOs",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Drauzio cita mais de 325 mil mortes por doenças cardiovasculares",
-   "data": "2026-12-17",
    "canal": "",
    "fonte": "auto"
   }
