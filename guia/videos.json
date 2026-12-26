@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "WsWBt4ubu4c",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Melanoma: quem chegou perto de 98% de sobrevida?",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "ZI2KTkoIkSI",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Tuberculose matou mais de 1 milhão em 2024. O que faz a BCG?",
    "data": "2026-12-19",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "X0T3XSNkft0",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Drauzio cita 570 mil mortes por aids no mundo. O que mudou?",
-   "data": "2026-12-18",
    "canal": "",
    "fonte": "auto"
   }
