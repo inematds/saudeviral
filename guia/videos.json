@@ -12,6 +12,16 @@
    "fonte": "auto"
   },
   {
+   "id": "QYuWOIAjuFc",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "O que acontece quando você adia a ida ao banheiro?",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "ZI2KTkoIkSI",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Quase 8 anos sem sair de casa: o caso de TOC no Radar Saúde",
    "data": "2026-12-20",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "NbtzEqBJVcc",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Tuberculose matou mais de 1 milhão em 2024. O que faz a BCG?",
-   "data": "2026-12-19",
    "canal": "",
    "fonte": "auto"
   }
