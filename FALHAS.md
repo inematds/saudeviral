@@ -2,6 +2,7 @@
 
 | data | o que quebrou | menor correção | prompt \| infra |
 |---|---|---|---|
+| 29/12/2026 | Áudio dos vídeos do YouTube deixou de baixar ("Requested format is not available"): os scripts usavam o Python do sistema, com yt-dlp de agosto, que falha no player atual | download pelo `venv/bin/python` do inemavox (yt-dlp de dezembro) em `coleta/transcrever.sh`; testado com vídeo que falhava | infra |
 | 16/12/2026 | rodada de teste (`VALIDAR=1`) no sábado ou domingo publicaria o vídeo longo no YouTube: só o curto recebia o `SEM_YT` (achado na revisão do playbook do imobviral) | `auto/rodar.sh`: `VALIDAR` passa `SEM_YT=1` também ao `longo.sh` | infra |
 | 2026-11-28 | curto reprovado por passar de 420 palavras em 25, 26 e 27/11, sem vídeo no dia: 19 falas × ~23 palavras não cabem em 400, e a correção só dizia "passou" | pedido de 280 a 350 palavras e até 18 por fala; ao estourar, a correção mostra as falas mais longas e tira o último assunto (aceita 4) | prompt |
 | 2026-10-24 | Roteiro do semanal: script auxiliar em /tmp com nome já usado (saudeviral-encurta.py); o Write falhou, o Bash rodou o script velho e regravou o roteiro.json de 17/10 (f6 e f11 voltaram à versão anterior; restaurado pelo avatar/fala.txt) | script auxiliar com nome único por edição + assert do caminho alvo dentro do script | prompt |
