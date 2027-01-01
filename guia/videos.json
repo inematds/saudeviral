@@ -12,6 +12,16 @@
    "fonte": "auto"
   },
   {
+   "id": "X6GWMnorO3g",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Colesterol ruim: de onde vêm os 7 a 10% de queda?",
+   "data": "2027-01-01",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "cnE3llQ_e2k",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Salmonela por mais de 7 dias na esponja? O que diz o estudo",
    "data": "2026-12-23",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "UtzGW2yExfU",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Câncer de próstata: por que ele pode passar despercebido?",
-   "data": "2026-12-22",
    "canal": "",
    "fonte": "auto"
   }
