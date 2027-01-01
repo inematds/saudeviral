@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "aDllYEY13Pk",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Por que a força nas pernas caiu 3× mais rápido que a massa muscular?",
+   "data": "2027-01-01",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "cnE3llQ_e2k",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Câncer de próstata: por que ele pode passar despercebido?",
    "data": "2026-12-22",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "UxLSFdXhoOo",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "Drauzio cita mais de 325 mil mortes cardiovasculares no Brasil",
-   "data": "2026-12-21",
    "canal": "",
    "fonte": "auto"
   }
